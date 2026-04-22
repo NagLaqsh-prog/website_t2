@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Flipkart Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h1 class="logo">Flipkart</h1>
+    <input 
+      type="text" 
+      id="searchInput" 
+      placeholder="Search for products..."
+      onkeyup="searchProducts()"
+    >
+    <div class="cart">🛒 Cart <span id="cart-count">0</span></div>
+  </header>
+
+  <!-- Products -->
+  <main class="products" id="product-list">
+
+    <div class="product" data-name="smartphone">
+      <img src="https://via.placeholder.com/200/2874f0/ffffff">
+      <h3>Smartphone</h3>
+      <p>₹15,999</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="product" data-name="headphones">
+      <img src="https://via.placeholder.com/200/ff9f00/ffffff">
+      <h3>Headphones</h3>
+      <p>₹1,999</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="product" data-name="laptop">
+      <img src="https://via.placeholder.com/200/00c853/ffffff">
+      <h3>Laptop</h3>
+      <p>₹55,999</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="product" data-name="watch">
+      <img src="https://via.placeholder.com/200/d500f9/ffffff">
+      <h3>Smart Watch</h3>
+      <p>₹2,999</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="product" data-name="camera">
+      <img src="https://via.placeholder.com/200/f44336/ffffff">
+      <h3>Camera</h3>
+      <p>₹25,999</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
